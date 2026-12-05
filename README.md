@@ -19,9 +19,6 @@ Strike ADB Rescue switches it back on, so ADB keeps working without installing S
 
 </div>
 
-> **Release status:** The first public release is being prepared. Until it is published,
-> the **Car APK** link opens an empty Releases page.
-
 ## What it does
 
 | | What Strike ADB Rescue does |
